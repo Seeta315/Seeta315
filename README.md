@@ -35,7 +35,7 @@
 
 ---
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=300&size=15&pause=1000&width=435&lines=Connect+with+me" alt="Typing SVG" /></a>
----
+
 <a href="http://www.linkedin.com/in/durgaseeta" target="_blank">
   <img src="https://img.icons8.com/color/48/000000/linkedin.png"/>
 </a>
@@ -49,6 +49,16 @@
 ---
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Coding+Profiles" alt="Typing SVG" /></a>
+
+<a href="https://www.codechef.com/users/seeta_mamidi" target="_blank">
+  <img src="https://img.icons8.com/color/48/000000/codechef.png"/>
+</a>
+<a href="https://leetcode.com/u/Seeta/" target="_blank">
+  <img src="https://img.icons8.com/external-tal-revivo-shadow-tal-revivo/48/000000/external-level-up-your-coding-skills-and-quickly-land-a-job-logo-shadow-tal-revivo.png"/>
+</a>
+<a href="https://www.hackerrank.com/profile/durgaseeta2005" target="_blank">
+  <img src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/48/000000/external-hackerrank-is-a-technology-company-that-focuses-on-competitive-programming-logo-color-tal-revivo.png"/>
+</a>
 
 
 
